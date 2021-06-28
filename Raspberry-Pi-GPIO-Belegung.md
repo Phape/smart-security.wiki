@@ -12,6 +12,7 @@ Nach BCM-Schema (nach GPIO-Nummern), nicht nach Pin-Nummern.
 | 15     | Drehschalter (PIN_DT)              | Ja                         |
 | 16     | Drehschalter (PIN_CLK)             | Ja                         |
 | 18     | Bewegungssensor (PIR)              | Nein                       |
+| 22     | Lichtschranke (SIG)                | Nein                       |
 | 23     | LED (LED_GRUEN)                    | Nein                       |
 | 24     | LED (LED_ROT)                      | Nein                       |
 | 25     | Buzzer / Lautsprecher (BUZZER_PIN) | Nein                       |
